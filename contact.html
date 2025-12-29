@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Get in touch with 5 Clowns Digital Marketing Agency in Indore. We're here to help grow your business.">
+    <title>Contact Us - 5 Clowns Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        
+        .info-card {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--light-blue);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+        
+        .info-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .info-title {
+            font-size: 1.3rem;
+            color: var(--light-blue);
+            margin-bottom: 0.5rem;
+        }
+        
+        .info-text {
+            color: var(--text-gray);
+            line-height: 1.8;
+        }
+        
+        .info-text a {
+            color: var(--primary-white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .info-text a:hover {
+            color: var(--light-blue);
+        }
+        
+        .contact-form {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 3rem;
+        }
+        
+        .form-title {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-white);
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        
+        .map-container {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--light-blue) 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-white);
+            margin-top: 3rem;
+            border: 1px solid var(--border-color);
+        }
+        
+        .office-hours {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .hours-title {
+            font-size: 1.5rem;
+            color: var(--light-blue);
+            margin-bottom: 1.5rem;
+        }
+        
+        .hours-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .hours-item:last-child {
+            border-bottom: none;
+        }
+        
+        .day {
+            color: var(--primary-white);
+            font-weight: 500;
+        }
+        
+        .time {
+            color: var(--text-gray);
+        }
+        
+        .faq-section {
+            margin-top: 4rem;
+        }
+        
+        .faq-item {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            border-color: var(--light-blue);
+        }
+        
+        .faq-question {
+            font-size: 1.2rem;
+            color: var(--primary-white);
+            margin-bottom: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            color: var(--text-gray);
+            line-height: 1.8;
+            display: none;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        .faq-toggle {
+            font-size: 1.5rem;
+            color: var(--light-blue);
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div>
+                    <div class="logo-text">5 CLOWNS</div>
+                    <span class="logo-subtitle">Digital Marketing Agency</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="animated-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Get In Touch</h1>
+            <h2>Let's Start Your Digital Journey</h2>
+            <p>Have a project in mind? Want to discuss how we can help grow your business? We'd love to hear from you. Reach out to us and let's create something amazing together!</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact-main">
+        <div class="contact-container">
+            <!-- Contact Information -->
+            <div class="contact-info scroll-reveal">
+                <div class="info-card">
+                    <span class="info-icon">📍</span>
+                    <h3 class="info-title">Visit Our Office</h3>
+                    <p class="info-text">
+                        5 Clowns Private Limited<br>
+                        123, Vijay Nagar<br>
+                        Indore, Madhya Pradesh 452010<br>
+                        India
+                    </p>
+                </div>
+                
+                <div class="info-card">
+                    <span class="info-icon">📞</span>
+                    <h3 class="info-title">Call Us</h3>
+                    <p class="info-text">
+                        Phone: <a href="tel:+919876543210">+91 98765 43210</a><br>
+                        Toll Free: <a href="tel:18001234567">1800 123 4567</a><br>
+                        WhatsApp: <a href="https://wa.me/919876543210">+91 98765 43210</a>
+                    </p>
+                </div>
+                
+                <div class="info-card">
+                    <span class="info-icon">📧</span>
+                    <h3 class="info-title">Email Us</h3>
+                    <p class="info-text">
+                        General Inquiries: <a href="mailto:info@5clowns.com">info@5clowns.com</a><br>
+                        New Business: <a href="mailto:sales@5clowns.com">sales@5clowns.com</a><br>
+                        Support: <a href="mailto:support@5clowns.com">support@5clowns.com</a>
+                    </p>
+                </div>
+                
+                <div class="info-card">
+                    <span class="info-icon">🌐</span>
+                    <h3 class="info-title">Follow Us</h3>
+                    <div class="social-links" style="justify-content: flex-start; margin-top: 1rem;">
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="LinkedIn">💼</a>
+                        <a href="#" title="YouTube">📺</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Form -->
+            <div class="contact-form scroll-reveal">
+                <h3 class="form-title">Send Us a Message</h3>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select id="service" name="service">
+                            <option value="">Select a service</option>
+                            <option value="seo">Search Engine Optimization</option>
+                            <option value="social">Social Media Marketing</option>
+                            <option value="ppc">Pay-Per-Click Advertising</option>
+                            <option value="content">Content Marketing</option>
+                            <option value="branding">Brand Development</option>
+                            <option value="email">Email Marketing</option>
+                            <option value="web">Website Design & Development</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="budget">Budget Range</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="under-50k">Under ₹50,000</option>
+                            <option value="50k-1l">₹50,000 - ₹1,00,000</option>
+                            <option value="1l-3l">₹1,00,000 - ₹3,00,000</option>
+                            <option value="3l-5l">₹3,00,000 - ₹5,00,000</option>
+                            <option value="above-5l">Above ₹5,00,000</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFICE HOURS -->
+    <section id="office-hours">
+        <div class="office-hours scroll-reveal" style="max-width: 800px; margin: 0 auto;">
+            <h3 class="hours-title">Office Hours</h3>
+            <div class="hours-list">
+                <div class="hours-item">
+                    <span class="day">Monday</span>
+                    <span class="time">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Tuesday</span>
+                    <span class="time">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Wednesday</span>
+                    <span class="time">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Thursday</span>
+                    <span class="time">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Friday</span>
+                    <span class="time">9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Saturday</span>
+                    <span class="time">10:00 AM - 4:00 PM</span>
+                </div>
+                <div class="hours-item">
+                    <span class="day">Sunday</span>
+                    <span class="time">Closed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <section id="map">
+        <div class="map-container scroll-reveal">
+            🗺️ Indore, Madhya Pradesh
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="faq-section">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Quick answers to common questions</p>
+        
+        <div style="max-width: 900px; margin: 0 auto;">
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>How long does it take to see results from digital marketing?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    The timeline varies depending on the service. SEO typically takes 3-6 months to show significant results, while PPC campaigns can generate immediate traffic. Social media marketing shows gradual growth over 2-4 months. We provide realistic timelines during our initial consultation based on your specific goals and industry.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>What makes 5 Clowns different from other agencies?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We combine creativity with data-driven strategies, maintain transparent communication, and focus on long-term partnerships rather than short-term gains. Our team's diverse expertise, local market knowledge, and commitment to staying ahead of digital trends set us apart. We also provide personalized attention to each client, regardless of their size.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>Do you work with businesses outside Indore?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Absolutely! While we're based in Indore, we work with clients across India and internationally. Our digital-first approach allows us to collaborate effectively with businesses anywhere. We use video calls, project management tools, and regular communication to ensure seamless collaboration regardless of location.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>What is your pricing structure?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Our pricing is customized based on your specific needs, goals, and budget. We offer flexible packages for different services and can create custom solutions. During our initial consultation, we'll discuss your requirements and provide a detailed proposal with transparent pricing. We believe in delivering value and ensuring our services fit within your budget.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>Do you require long-term contracts?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We offer both project-based and retainer-based engagements. While we recommend ongoing partnerships for services like SEO and social media marketing (which require consistent effort), we're flexible and can work with your preferences. We believe in earning your business through results, not just contracts.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>How do you measure and report success?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We use industry-standard analytics tools and provide regular detailed reports showing key metrics like traffic, conversions, engagement, ROI, and more. We establish clear KPIs at the start of each project and track progress against these goals. You'll receive monthly reports and have access to real-time dashboards to monitor performance.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>Can you help with a specific project or do you only offer full-service packages?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We're flexible! Whether you need help with a specific project (like a website redesign or a single campaign) or want comprehensive digital marketing services, we can accommodate your needs. We'll work with you to create a solution that fits your requirements and budget.
+                </div>
+            </div>
+            
+            <div class="faq-item scroll-reveal">
+                <div class="faq-question">
+                    <span>What industries do you specialize in?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We have experience across various industries including e-commerce, healthcare, education, real estate, hospitality, technology, professional services, and more. Our diverse team brings expertise from different sectors, allowing us to adapt our strategies to any industry's unique challenges and opportunities.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="cta" style="text-align: center; padding: 6rem 5%;">
+        <div class="scroll-reveal">
+            <h2 class="section-title">Ready to Transform Your Digital Presence?</h2>
+            <p class="section-subtitle">Schedule a free consultation with our experts today</p>
+            <div class="btn-group">
+                <a href="#contactForm" class="btn btn-primary">Book Free Consultation</a>
+                <a href="tel:+919876543210" class="btn btn-secondary">Call Us Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>5 Clowns</h3>
+                <p>Leading Digital Marketing Agency in Indore, dedicated to transforming businesses through innovative digital strategies.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="team.html">Our Team</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="services.html">SEO Optimization</a>
+                <a href="services.html">Social Media Marketing</a>
+                <a href="services.html">PPC Advertising</a>
+                <a href="services.html">Content Marketing</a>
+                <a href="services.html">Brand Development</a>
+                <a href="services.html">Email Marketing</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 Indore, Madhya Pradesh, India</p>
+                <p>📧 info@5clowns.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>🕐 Mon - Sat: 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 5 Clowns Private Limited. All Rights Reserved. | Designed with ❤️ in Indore</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // FAQ Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // Close other items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current item
+                    this.classList.toggle('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

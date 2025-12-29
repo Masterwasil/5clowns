@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Explore our portfolio of successful digital marketing campaigns and projects at 5 Clowns.">
+    <title>Portfolio - 5 Clowns Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    You've spotted the problem correctly! The text is being cut off because the main container for each portfolio item (.portfolio-item) has a fixed height that's too small to fit both the image and the text content below it. The overflow: hidden style on that container is then hiding anything that doesn't fit.
+
+The Fix
+The solution is simple: we just need to remove the fixed height from the .portfolio-item CSS rule. This will allow each card to grow automatically to whatever height is needed to display all its content.
+
+Corrected Code
+Here is your complete portfolio.html file with the fix applied. I have commented out the problematic line of CSS for you. Simply replace your old code with this new version.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Explore our portfolio of successful digital marketing campaigns and projects at 5 Clowns.">
+    <title>Portfolio - 5 Clowns Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 20px;
+            /* height: 400px; */ /* <-- FIX: This line was removed. It was cutting off the text. */
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+        }
+        
+        .portfolio-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--light-blue) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            transition: transform 0.4s ease;
+        }
+        
+        .portfolio-item:hover .portfolio-image {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-content {
+            padding: 2rem;
+        }
+        
+        .portfolio-category {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--light-blue);
+            color: var(--primary-white);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+        
+        .portfolio-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-white);
+        }
+        
+        .portfolio-description {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+        
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            background: transparent;
+            border: 2px solid var(--light-blue);
+            color: var(--primary-white);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--light-blue);
+            transform: translateY(-2px);
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-black) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--light-blue);
+            font-size: 1.1rem;
+        }
+        
+        .testimonial-position {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+        
+        .stats-highlight {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-box {
+            text-align: center;
+            padding: 1.5rem;
+            background: rgba(59, 130, 246, 0.1);
+            border-radius: 15px;
+            border: 1px solid var(--border-color);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--light-blue);
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div>
+                    <div class="logo-text">5 CLOWNS</div>
+                    <span class="logo-subtitle">Digital Marketing Agency</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="animated-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Our Portfolio</h1>
+            <h2>Success Stories & Case Studies</h2>
+            <p>Explore our portfolio of successful digital marketing campaigns and projects. Each project represents our commitment to delivering exceptional results and driving business growth for our clients.</p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO FILTER -->
+    <section id="portfolio-filter">
+        <div class="filter-buttons scroll-reveal">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="seo">SEO</button>
+            <button class="filter-btn" data-filter="social">Social Media</button>
+            <button class="filter-btn" data-filter="ppc">PPC</button>
+            <button class="filter-btn" data-filter="branding">Branding</button>
+            <button class="filter-btn" data-filter="content">Content</button>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO GRID -->
+    <section id="portfolio-grid">
+        <div class="card-grid">
+            <!-- Project 1 -->
+            <div class="card portfolio-item scroll-reveal" data-category="seo">
+                <div class="portfolio-image">🏪</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">SEO</span>
+                    <h3 class="portfolio-title">E-Commerce Growth Strategy</h3>
+                    <p class="portfolio-description">Increased organic traffic by 350% and revenue by 280% for a leading online retail store through comprehensive SEO optimization.</p>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="card portfolio-item scroll-reveal" data-category="social">
+                <div class="portfolio-image">🍔</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Social Media</span>
+                    <h3 class="portfolio-title">Restaurant Chain Campaign</h3>
+                    <p class="portfolio-description">Built a thriving social media community of 100K+ followers and increased foot traffic by 45% through engaging content and influencer partnerships.</p>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="card portfolio-item scroll-reveal" data-category="ppc">
+                <div class="portfolio-image">🏥</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">PPC</span>
+                    <h3 class="portfolio-title">Healthcare Lead Generation</h3>
+                    <p class="portfolio-description">Generated 500+ qualified leads per month with a 40% reduction in cost-per-lead through optimized Google Ads campaigns.</p>
+                </div>
+            </div>
+            
+            <!-- Project 4 -->
+            <div class="card portfolio-item scroll-reveal" data-category="branding">
+                <div class="portfolio-image">💼</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Branding</span>
+                    <h3 class="portfolio-title">Tech Startup Rebranding</h3>
+                    <p class="portfolio-description">Created a complete brand identity including logo, website, and marketing materials that helped secure $2M in funding.</p>
+                </div>
+            </div>
+            
+            <!-- Project 5 -->
+            <div class="card portfolio-item scroll-reveal" data-category="content">
+                <div class="portfolio-image">📚</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Content Marketing</span>
+                    <h3 class="portfolio-title">Educational Platform Growth</h3>
+                    <p class="portfolio-description">Developed content strategy that increased blog traffic by 500% and generated 10,000+ course enrollments through valuable content.</p>
+                </div>
+            </div>
+            
+            <!-- Project 6 -->
+            <div class="card portfolio-item scroll-reveal" data-category="seo">
+                <div class="portfolio-image">🏠</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">SEO</span>
+                    <h3 class="portfolio-title">Real Estate Local SEO</h3>
+                    <p class="portfolio-description">Dominated local search results for 50+ keywords, resulting in 200% increase in property inquiries and 150% boost in sales.</p>
+                </div>
+            </div>
+            
+            <!-- Project 7 -->
+            <div class="card portfolio-item scroll-reveal" data-category="social">
+                <div class="portfolio-image">👗</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Social Media</span>
+                    <h3 class="portfolio-title">Fashion Brand Launch</h3>
+                    <p class="portfolio-description">Successfully launched a new fashion brand on Instagram, achieving 50K followers and $500K in sales within the first 6 months.</p>
+                </div>
+            </div>
+            
+            <!-- Project 8 -->
+            <div class="card portfolio-item scroll-reveal" data-category="ppc">
+                <div class="portfolio-image">🚗</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">PPC</span>
+                    <h3 class="portfolio-title">Automotive Dealership Campaign</h3>
+                    <p class="portfolio-description">Increased showroom visits by 60% and test drives by 75% through targeted Facebook and Google Ads campaigns.</p>
+                </div>
+            </div>
+            
+            <!-- Project 9 -->
+            <div class="card portfolio-item scroll-reveal" data-category="branding">
+                <div class="portfolio-image">☕</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Branding</span>
+                    <h3 class="portfolio-title">Café Chain Identity</h3>
+                    <p class="portfolio-description">Developed comprehensive brand identity and marketing strategy for a café chain expanding to 15 locations across the state.</p>
+                </div>
+            </div>
+            
+            <!-- Project 10 -->
+            <div class="card portfolio-item scroll-reveal" data-category="content">
+                <div class="portfolio-image">💪</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">Content Marketing</span>
+                    <h3 class="portfolio-title">Fitness App Content Strategy</h3>
+                    <p class="portfolio-description">Created engaging video content and blog articles that drove 100K+ app downloads and established brand as fitness authority.</p>
+                </div>
+            </div>
+            
+            <!-- Project 11 -->
+            <div class="card portfolio-item scroll-reveal" data-category="seo">
+                <div class="portfolio-image">⚖️</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">SEO</span>
+                    <h3 class="portfolio-title">Law Firm Digital Presence</h3>
+                    <p class="portfolio-description">Achieved first-page rankings for 30+ competitive legal keywords, resulting in 300% increase in consultation requests.</p>
+                </div>
+            </div>
+            
+            <!-- Project 12 -->
+            <div class="card portfolio-item scroll-reveal" data-category="ppc">
+                <div class="portfolio-image">🎓</div>
+                <div class="portfolio-content">
+                    <span class="portfolio-category">PPC</span>
+                    <h3 class="portfolio-title">Education Institute Admissions</h3>
+                    <p class="portfolio-description">Generated 1,000+ qualified admission inquiries with 35% conversion rate through strategic PPC campaigns across multiple platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDY HIGHLIGHT -->
+    <section id="case-study">
+        <h2 class="section-title">Featured Case Study</h2>
+        <p class="section-subtitle">Deep dive into one of our most successful campaigns</p>
+        
+        <div class="card scroll-reveal" style="max-width: 1000px; margin: 0 auto;">
+            <h3 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--light-blue);">🏪 E-Commerce Success Story</h3>
+            
+            <div style="margin-bottom: 2rem;">
+                <h4 style="color: var(--primary-white); margin-bottom: 1rem;">The Challenge</h4>
+                <p style="color: var(--text-gray); line-height: 1.8;">A mid-sized e-commerce store was struggling with low organic visibility, high bounce rates, and declining sales. They were heavily dependent on paid advertising, which was eating into their profit margins. They needed a sustainable, long-term solution to drive organic growth.</p>
+            </div>
+            
+            <div style="margin-bottom: 2rem;">
+                <h4 style="color: var(--primary-white); margin-bottom: 1rem;">Our Solution</h4>
+                <p style="color: var(--text-gray); line-height: 1.8;">We implemented a comprehensive digital marketing strategy combining technical SEO, content marketing, and conversion rate optimization. We conducted extensive keyword research, optimized product pages, created valuable blog content, improved site speed, and implemented structured data. We also redesigned key landing pages to improve user experience and conversion rates.</p>
+            </div>
+            
+            <div style="margin-bottom: 2rem;">
+                <h4 style="color: var(--primary-white); margin-bottom: 1rem;">The Results</h4>
+                <div class="stats-highlight">
+                    <div class="stat-box">
+                        <div class="stat-number">350%</div>
+                        <div class="stat-label">Increase in Organic Traffic</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">280%</div>
+                        <div class="stat-label">Revenue Growth</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">65%</div>
+                        <div class="stat-label">Reduction in Bounce Rate</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">45%</div>
+                        <div class="stat-label">Increase in Conversion Rate</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <h4 style="color: var(--primary-white); margin-bottom: 1rem;">Client Testimonial</h4>
+                <p style="color: var(--text-gray); line-height: 1.8; font-style: italic;">"Working with 5 Clowns has been transformative for our business. Their strategic approach and attention to detail helped us achieve results we never thought possible. We've not only increased our revenue significantly but also built a sustainable foundation for long-term growth. Highly recommended!"</p>
+                <p style="color: var(--light-blue); margin-top: 1rem; font-weight: bold;">- Rajesh Kumar, CEO, ShopNow India</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT TESTIMONIALS -->
+    <section id="testimonials">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Real feedback from real clients</p>
+        
+        <div class="card-grid">
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"5 Clowns transformed our online presence completely. Their SEO strategies helped us rank on the first page for our most important keywords, and our organic traffic has tripled in just 6 months. Outstanding work!"</div>
+                <div class="testimonial-author">Priya Sharma</div>
+                <div class="testimonial-position">Marketing Director, TechVision Solutions</div>
+            </div>
+            
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"The social media campaigns created by 5 Clowns were incredibly effective. We saw a 200% increase in engagement and our follower count grew from 5K to 50K in less than a year. They truly understand social media marketing."</div>
+                <div class="testimonial-author">Amit Patel</div>
+                <div class="testimonial-position">Owner, Café Delight Chain</div>
+            </div>
+            
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"Working with 5 Clowns has been a game-changer for our business. Their PPC campaigns are highly targeted and cost-effective. We've seen our cost-per-lead drop by 40% while lead quality has improved significantly."</div>
+                <div class="testimonial-author">Dr. Neha Gupta</div>
+                <div class="testimonial-position">Director, HealthCare Plus Clinic</div>
+            </div>
+            
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"The team at 5 Clowns is professional, creative, and results-driven. They helped us rebrand our company and create a digital presence that truly reflects our values. Our brand recognition has increased dramatically."</div>
+                <div class="testimonial-author">Vikram Singh</div>
+                <div class="testimonial-position">Founder, InnovateTech Startup</div>
+            </div>
+            
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"I highly recommend 5 Clowns for content marketing. Their content strategy helped us establish thought leadership in our industry. Our blog traffic increased by 500% and we're now generating quality leads consistently."</div>
+                <div class="testimonial-author">Anjali Verma</div>
+                <div class="testimonial-position">CEO, EduLearn Platform</div>
+            </div>
+            
+            <div class="testimonial-card scroll-reveal">
+                <div class="testimonial-text">"5 Clowns delivered exceptional results for our real estate business. Their local SEO expertise helped us dominate search results in Indore. We've seen a 200% increase in property inquiries and our sales have never been better."</div>
+                <div class="testimonial-author">Rahul Mehta</div>
+                <div class="testimonial-position">Director, Prime Properties</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="cta" style="text-align: center; padding: 6rem 5%;">
+        <div class="scroll-reveal">
+            <h2 class="section-title">Ready to Create Your Success Story?</h2>
+            <p class="section-subtitle">Let's discuss how we can help your business achieve similar results</p>
+            <div class="btn-group">
+                <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                <a href="services.html" class="btn btn-secondary">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>5 Clowns</h3>
+                <p>Leading Digital Marketing Agency in Indore, dedicated to transforming businesses through innovative digital strategies.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="team.html">Our Team</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="services.html">SEO Optimization</a>
+                <a href="services.html">Social Media Marketing</a>
+                <a href="services.html">PPC Advertising</a>
+                <a href="services.html">Content Marketing</a>
+                <a href="services.html">Brand Development</a>
+                <a href="services.html">Email Marketing</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 Indore, Madhya Pradesh, India</p>
+                <p>📧 info@5clowns.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>🕐 Mon - Sat: 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 5 Clowns Private Limited. All Rights Reserved. | Designed with ❤️ in Indore</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Portfolio Filter Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filterValue = this.getAttribute('data-filter');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'translateY(0)';
+                            }, 10);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Meet the talented team behind 5 Clowns Digital Marketing Agency in Indore.">
+    <title>Our Team - 5 Clowns Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .team-member {
+            text-align: center;
+            position: relative;
+        }
+        
+        .team-avatar {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, var(--accent-blue) 0%, var(--light-blue) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            transition: all 0.4s ease;
+            border: 4px solid var(--border-color);
+        }
+        
+        .team-member:hover .team-avatar {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 10px 40px rgba(59, 130, 246, 0.5);
+        }
+        
+        .team-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-white);
+        }
+        
+        .team-position {
+            color: var(--light-blue);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        
+        .team-bio {
+            color: var(--text-gray);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .team-social {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+        }
+        
+        .team-social a {
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--accent-blue);
+            border-radius: 50%;
+            color: var(--primary-white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+        
+        .team-social a:hover {
+            background: var(--light-blue);
+            transform: translateY(-3px);
+        }
+        
+        .department-section {
+            margin-bottom: 4rem;
+        }
+        
+        .department-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--light-blue);
+        }
+        
+        .values-grid {
+            display: grid;
+            /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */ /* <-- This was the old responsive setting */
+            grid-template-columns: repeat(3, 1fr); /* <-- FIX: This creates the 3-column layout you wanted */
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .value-item {
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .value-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .value-title {
+            font-size: 1.3rem;
+            color: var(--primary-white);
+            margin-bottom: 0.5rem;
+        }
+        
+        .value-description {
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <div>
+                    <div class="logo-text">5 CLOWNS</div>
+                    <span class="logo-subtitle">Digital Marketing Agency</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="animated-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>Meet Our Team</h1>
+            <h2>The Creative Minds Behind 5 Clowns</h2>
+            <p>Our diverse team of digital marketing experts, creative designers, content strategists, and tech enthusiasts work together to deliver exceptional results for our clients. Get to know the people who make the magic happen!</p>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP TEAM -->
+    <section id="leadership" class="department-section">
+        <h2 class="section-title">Leadership Team</h2>
+        <p class="section-subtitle">Guiding 5 Clowns towards excellence</p>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💼</div>
+                <h3 class="team-name">Arjun Malhotra</h3>
+                <p class="team-position">Founder & CEO</p>
+                <p class="team-bio">With over 15 years of experience in digital marketing, Arjun founded 5 Clowns with a vision to revolutionize the industry. His strategic thinking and leadership have been instrumental in the company's growth.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💼</div>
+                <h3 class="team-name">Priya Sharma</h3>
+                <p class="team-position">Chief Operating Officer</p>
+                <p class="team-bio">Priya brings 12 years of operational excellence to 5 Clowns. She ensures smooth execution of projects and maintains the highest standards of quality across all client deliverables.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💻</div>
+                <h3 class="team-name">Rahul Verma</h3>
+                <p class="team-position">Chief Technology Officer</p>
+                <p class="team-bio">Rahul leads our technology initiatives with expertise in marketing automation, analytics, and emerging technologies. He ensures we stay ahead of the digital curve.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STRATEGY & PLANNING -->
+    <section id="strategy" class="department-section">
+        <h3 class="department-title">🎯 Strategy & Planning Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍🎓</div>
+                <h3 class="team-name">Vikram Singh</h3>
+                <p class="team-position">Head of Strategy</p>
+                <p class="team-bio">Vikram develops comprehensive digital strategies that align with client goals. His analytical approach and market insights drive successful campaigns.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💼</div>
+                <h3 class="team-name">Anjali Patel</h3>
+                <p class="team-position">Senior Strategy Consultant</p>
+                <p class="team-bio">Anjali specializes in market research and competitive analysis. She helps clients identify opportunities and develop winning strategies.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💼</div>
+                <h3 class="team-name">Karan Mehta</h3>
+                <p class="team-position">Business Analyst</p>
+                <p class="team-bio">Karan analyzes data and market trends to provide actionable insights. His reports help clients make informed business decisions.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO & CONTENT TEAM -->
+    <section id="seo-content" class="department-section">
+        <h3 class="department-title">🔍 SEO & Content Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💻</div>
+                <h3 class="team-name">Amit Kumar</h3>
+                <p class="team-position">SEO Manager</p>
+                <p class="team-bio">Amit is an SEO expert with a proven track record of improving search rankings. He stays updated with algorithm changes and implements best practices.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💻</div>
+                <h3 class="team-name">Neha Gupta</h3>
+                <p class="team-position">Content Strategist</p>
+                <p class="team-bio">Neha creates compelling content strategies that engage audiences and drive conversions. Her storytelling skills bring brands to life.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍✍️</div>
+                <h3 class="team-name">Rohan Joshi</h3>
+                <p class="team-position">Senior Content Writer</p>
+                <p class="team-bio">Rohan crafts SEO-optimized content that ranks well and resonates with readers. His versatile writing style adapts to any industry.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA TEAM -->
+    <section id="social-media" class="department-section">
+        <h3 class="department-title">📱 Social Media Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💼</div>
+                <h3 class="team-name">Sanya Kapoor</h3>
+                <p class="team-position">Social Media Manager</p>
+                <p class="team-bio">Sanya leads our social media efforts with creativity and data-driven strategies. She builds engaged communities and drives brand awareness.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍🎨</div>
+                <h3 class="team-name">Aditya Sharma</h3>
+                <p class="team-position">Social Media Designer</p>
+                <p class="team-bio">Aditya creates eye-catching visuals and graphics that stop the scroll. His designs consistently drive high engagement rates.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💻</div>
+                <h3 class="team-name">Riya Desai</h3>
+                <p class="team-position">Community Manager</p>
+                <p class="team-bio">Riya manages online communities and engages with audiences across platforms. Her friendly approach builds lasting relationships.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAID ADVERTISING TEAM -->
+    <section id="paid-ads" class="department-section">
+        <h3 class="department-title">💰 Paid Advertising Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💼</div>
+                <h3 class="team-name">Nikhil Reddy</h3>
+                <p class="team-position">PPC Manager</p>
+                <p class="team-bio">Nikhil manages high-performing PPC campaigns across Google, Facebook, and other platforms. His optimization skills maximize ROI.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💻</div>
+                <h3 class="team-name">Pooja Agarwal</h3>
+                <p class="team-position">Google Ads Specialist</p>
+                <p class="team-bio">Pooja is a certified Google Ads expert who creates campaigns that drive qualified traffic and conversions at optimal costs.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💻</div>
+                <h3 class="team-name">Aryan Khanna</h3>
+                <p class="team-position">Social Ads Specialist</p>
+                <p class="team-bio">Aryan specializes in Facebook and Instagram advertising. His creative ad campaigns consistently outperform industry benchmarks.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CREATIVE TEAM -->
+    <section id="creative" class="department-section">
+        <h3 class="department-title">🎨 Creative Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍🎨</div>
+                <h3 class="team-name">Kabir Malhotra</h3>
+                <p class="team-position">Creative Director</p>
+                <p class="team-bio">Kabir leads our creative team with innovative ideas and stunning designs. His work has won multiple industry awards.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍🎨</div>
+                <h3 class="team-name">Ishita Rao</h3>
+                <p class="team-position">Senior Graphic Designer</p>
+                <p class="team-bio">Ishita creates beautiful designs that communicate brand messages effectively. Her attention to detail is unmatched.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💻</div>
+                <h3 class="team-name">Dev Patel</h3>
+                <p class="team-position">UI/UX Designer</p>
+                <p class="team-bio">Dev designs intuitive user experiences that delight users and drive conversions. His work balances aesthetics with functionality.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANALYTICS TEAM -->
+    <section id="analytics" class="department-section">
+        <h3 class="department-title">📊 Analytics & Insights Department</h3>
+        
+        <div class="card-grid">
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💼</div>
+                <h3 class="team-name">Siddharth Nair</h3>
+                <p class="team-position">Analytics Manager</p>
+                <p class="team-bio">Siddharth transforms data into actionable insights. His analytical expertise helps clients make informed decisions and optimize performance.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👩‍💻</div>
+                <h3 class="team-name">Meera Iyer</h3>
+                <p class="team-position">Data Analyst</p>
+                <p class="team-bio">Meera analyzes campaign data and identifies trends that drive strategy. Her reports provide clear, actionable recommendations.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+            
+            <div class="card team-member scroll-reveal">
+                <div class="team-avatar">👨‍💻</div>
+                <h3 class="team-name">Harsh Gupta</h3>
+                <p class="team-position">Conversion Specialist</p>
+                <p class="team-bio">Harsh focuses on optimizing conversion rates through testing and analysis. His work directly impacts client revenue.</p>
+                <div class="team-social">
+                    <a href="#" title="LinkedIn">💼</a>
+                    <a href="#" title="Email">📧</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM CULTURE -->
+    <section id="culture">
+        <h2 class="section-title">Our Team Culture</h2>
+        <p class="section-subtitle">What makes 5 Clowns a great place to work</p>
+        
+        <div class="values-grid">
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">🤝</span>
+                <h3 class="value-title">Collaboration</h3>
+                <p class="value-description">We believe in the power of teamwork. Our collaborative environment encourages knowledge sharing and collective problem-solving.</p>
+            </div>
+            
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">🚀</span>
+                <h3 class="value-title">Innovation</h3>
+                <p class="value-description">We encourage creative thinking and experimentation. Our team is always exploring new ideas and approaches to stay ahead.</p>
+            </div>
+            
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">📚</span>
+                <h3 class="value-title">Continuous Learning</h3>
+                <p class="value-description">We invest in our team's growth through training, workshops, and certifications. Learning never stops at 5 Clowns.</p>
+            </div>
+            
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">⚖️</span>
+                <h3 class="value-title">Work-Life Balance</h3>
+                <p class="value-description">We value our team's well-being. Flexible work arrangements and a supportive environment help maintain healthy balance.</p>
+            </div>
+            
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">🎉</span>
+                <h3 class="value-title">Celebration</h3>
+                <p class="value-description">We celebrate wins, big and small. Regular team events and recognition programs keep morale high and spirits bright.</p>
+            </div>
+            
+            <div class="value-item scroll-reveal">
+                <span class="value-icon">🌟</span>
+                <h3 class="value-title">Excellence</h3>
+                <p class="value-description">We strive for excellence in everything we do. Our commitment to quality drives us to exceed expectations consistently.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN US SECTION -->
+    <section id="join-us" style="text-align: center; padding: 6rem 5%;">
+        <div class="scroll-reveal">
+            <h2 class="section-title">Join Our Team</h2>
+            <p class="section-subtitle">We're always looking for talented individuals to join the 5 Clowns family</p>
+            <p style="color: var(--text-gray); max-width: 800px; margin: 0 auto 3rem; line-height: 1.8;">
+                If you're passionate about digital marketing, love creative challenges, and want to work with a dynamic team that values innovation and excellence, we'd love to hear from you. Check out our current openings or send us your resume.
+            </p>
+            <div class="btn-group">
+                <a href="contact.html" class="btn btn-primary">View Open Positions</a>
+                <a href="contact.html" class="btn btn-secondary">Send Your Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>5 Clowns</h3>
+                <p>Leading Digital Marketing Agency in Indore, dedicated to transforming businesses through innovative digital strategies.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook">📘</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="Instagram">📷</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="team.html">Our Team</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="services.html">SEO Optimization</a>
+                <a href="services.html">Social Media Marketing</a>
+                <a href="services.html">PPC Advertising</a>
+                <a href="services.html">Content Marketing</a>
+                <a href="services.html">Brand Development</a>
+                <a href="services.html">Email Marketing</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>📍 Indore, Madhya Pradesh, India</p>
+                <p>📧 info@5clowns.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>🕐 Mon - Sat: 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 5 Clowns Private Limited. All Rights Reserved. | Designed with ❤️ in Indore</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
